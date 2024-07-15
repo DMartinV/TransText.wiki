@@ -17,12 +17,30 @@ Click [here](https://github.com/DMartinV/TransText/blob/main/main.py) to browse 
 ## Detect Encoding
 Program that detects the character encoding of files. Click [here](https://github.com/DMartinV/TransText/tree/main/m1_detect_encoding ) to browse the source file.
 
+This program has two versions: a command-line version and a GUI version.
+### Command-line script
+
+Usage: $ python function_detectEncoding.py -i <file_path>
+
+Example: $ python function_detectEncoding.py -i /path/file/name.txt
+
+### GUI
+
 ![image](https://github.com/user-attachments/assets/226bdee0-3dbc-444b-b000-e15a1e8271f2)
 
 ***
 
 ## Convert Encoding
 Feature that converts the encoding of a file. Click [here](https://github.com/DMartinV/TransText/tree/main/m2_convert_encoding ) to browse the source file.
+
+This program has two versions: a command-line version and a GUI version.
+### Command-line script
+
+Usage: $ python function_convertEncoding.py <sourceFile> -e <outputEncoding> [-o <outputFile>]
+
+Example: $ python function_convertEncoding.py /path/file.txt -e utf-8 -o /path/output/file.txt
+
+### GUI
 
 ![image](https://github.com/user-attachments/assets/a94537cf-c6c4-4e09-bc55-91e5f98611c5)
 
