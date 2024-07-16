@@ -10,6 +10,8 @@ Click [here](https://github.com/DMartinV/TransText/blob/main/main.py) to browse 
 * Resources: option to view documentation of the application or the [GitHub repository](https://github.com/DMartinV/TransText).
 * About: option to view the license and the about me.
 
+![image](https://github.com/user-attachments/assets/0f4100ba-df08-467d-8cc5-64802ab1248a)
+
 ***
 
 ## Detect Encoding
@@ -27,6 +29,7 @@ Example:
 `$ python function_detectEncoding.py -i /path/file/name.txt`
 
 ### GUI
+![image](https://github.com/user-attachments/assets/f6aa7df5-736f-4ab4-a84a-e1678dafc843)
 
 ***
 
@@ -45,6 +48,7 @@ Example:
 `$ python function_convertEncoding.py /path/file.txt -e utf-8 -o /path/output/file.txt`
 
 ### GUI
+![image](https://github.com/user-attachments/assets/ff7a7cf7-25fd-4ab4-8a52-952088298bf3)
 
 ## File to Text
 Feature that extracts content from different file formats and saves it into plain text files. Click [here](https://github.com/DMartinV/TransText/tree/main/m3_file_text ) to browse the source file.
@@ -62,6 +66,7 @@ Example:
 `$ python function_fileText.py /path/document.docx -o /path/output.txt`
 
 ### GUI
+![image](https://github.com/user-attachments/assets/b30f9326-8a2b-470c-a1bb-b40fe6e6757f)
 
 ***
 
@@ -81,6 +86,7 @@ Example:
 `$ python function_pdfText.py -i /path/document.pdf -o /path/output.txt`
 
 ### GUI
+![image](https://github.com/user-attachments/assets/6b322410-7d62-40ca-8102-e846d6905cf0)
 
 ***
 
@@ -100,6 +106,7 @@ Example:
 `$ python function_excelText.py -i /path/document.xlsx -o /path/output.txt`
 
 ### GUI
+![image](https://github.com/user-attachments/assets/cdf7e090-82c4-472a-93a7-b34361f89c6f)
 
 ***
 
@@ -119,4 +126,5 @@ Example:
 `$ python function_imageText.py -i /path/image.jpg -l eng -o /path/output.txt`
 
 ### GUI
+![image](https://github.com/user-attachments/assets/746d0974-d793-46a8-92fc-80137ccd9d16)
 
