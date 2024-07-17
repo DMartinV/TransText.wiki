@@ -113,6 +113,8 @@ Example:
 ## Image to Text
 Feature that extracts textual content from images and saves it into a plain text file. Click [here](https://github.com/DMartinV/TransText/tree/main/m6_image_text )to browse the source file.
 
+Before using this feature, you must install pytesseract. Click [here](https://github.com/tesseract-ocr/tessdoc/blob/main/Installation.md) to see the installation process.
+
 This program has two versions: a command-line version and a GUI version.
 
 ### Command-line script
