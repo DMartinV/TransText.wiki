@@ -126,4 +126,4 @@ Example:
 `$ python function_imageText.py -i /path/image.jpg -l eng -o /path/output.txt`
 
 ### GUI
-![Captura de pantalla 2024-07-17 025105](https://github.com/user-attachments/assets/ad4a6ab0-ba31-46e8-a9b3-930984896cc9)
+![image](https://github.com/user-attachments/assets/a9c208ad-1e39-4017-9360-8a3632ffde0d)
